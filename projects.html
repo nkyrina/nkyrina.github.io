@@ -18,9 +18,19 @@
     <div class="title-bar">quest_log.exe</div>
     <div class="content">
         <h1>Projects</h1>
-        <h2>Project name</h2>
-        <p>What it does, what you used, and what you did.</p>
+        <button class="open-button" popovertarget="cpu">8-bit CPU</button>
     </div>
+    </div>
+
+    <div class="window popup" id="cpu" popover>
+      <div class="title-bar">
+        <span>cpu.exe</span>
+        <button class="close-button" popovertarget="cpu" popovertargetaction="hide" aria-label="Close">X</button>
+      </div>
+      <div class="content">
+        <h2>8-bit Multi-Cycle CPU</h2>
+        <p>A custom CPU I'm designing in Verilog on a DE1-SoC FPGA.</p>
+      </div>
     </div>
 </body>
 </html>

@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap');
 
 body {
   margin: 0;
@@ -60,4 +60,55 @@ h1, h2, h3, .title-bar {
 .menu a:active {
   transform: translate(4px, 4px);
   box-shadow: none;
+}
+
+/* Pop-up windows */
+.title-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.popup {
+  width: calc(100% - 40px);
+  margin: auto;
+  padding: 0;
+}
+
+.popup::backdrop {
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.open-button,
+.close-button {
+  font-family: 'Pixelify Sans', monospace;
+  font-size: 16px;
+  color: #111;
+  background: #fff;
+  border: 3px solid #111;
+  cursor: pointer;
+}
+
+.open-button {
+  padding: 8px 16px;
+  box-shadow: 4px 4px 0 #111;
+}
+
+.open-button:hover,
+.close-button:hover {
+  background: #111;
+  color: #fff;
+}
+
+.close-button:hover {
+  border-color: #fff;
+}
+
+.content a {
+  color: #111;
+}
+
+.content a:hover {
+  background: #111;
+  color: #fff;
 }
