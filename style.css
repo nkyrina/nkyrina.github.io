@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans&display=swap');
+
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: system-ui, sans-serif;
+  color: #111;
+  background-color: #fff;
+  background-image:
+    linear-gradient(#ddd 1px, transparent 1px),
+    linear-gradient(90deg, #ddd 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+h1, h2, h3, .title-bar {
+  font-family: 'Pixelify Sans', monospace;
+}
+
+.window {
+  max-width: 600px;
+  margin: 0 auto 32px;
+  background: #fff;
+  border: 3px solid #111;
+  box-shadow: 8px 8px 0 #111;
+}
+
+.title-bar {
+  background: #111;
+  color: #fff;
+  padding: 6px 12px;
+}
+
+.content {
+  padding: 16px 20px;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.menu a {
+  font-family: 'Pixelify Sans', monospace;
+  color: #111;
+  background: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 3px solid #111;
+  box-shadow: 4px 4px 0 #111;
+}
+
+.menu a:hover {
+  background: #111;
+  color: #fff;
+}
+
+.menu a:active {
+  transform: translate(4px, 4px);
+  box-shadow: none;
+}
