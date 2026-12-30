@@ -18,7 +18,12 @@
     <div class="title-bar">quest_log.exe</div>
     <div class="content">
         <h1>Projects</h1>
-        <button class="open-button" popovertarget="cpu">8-bit CPU</button>
+        <p>Select a quest to see the details.</p>
+        <div class="button-list">
+          <button class="open-button" popovertarget="cpu">8-bit CPU</button>
+          <button class="open-button" popovertarget="vibecheck">VibeCheck</button>
+          <button class="open-button" popovertarget="fright-academy">Fright Academy</button>
+        </div>
     </div>
     </div>
 
@@ -29,7 +34,51 @@
       </div>
       <div class="content">
         <h2>8-bit Multi-Cycle CPU</h2>
-        <p>A custom CPU I'm designing in Verilog on a DE1-SoC FPGA.</p>
+        <p>Nov. 2026 – Present</p>
+        <p><strong>Built with:</strong> Verilog, Quartus Prime, ModelSim, DE1-SoC FPGA</p>
+        <ul>
+          <li>Designing a custom 8-bit CPU on an FPGA, with 8 registers and 16-bit instructions that use a 4-bit opcode.</li>
+          <li>Each instruction runs over several clock cycles: fetch, decode, execute and write-back.</li>
+          <li>Defined the instruction set and designed the datapath, including the register file, ALU, program counter, pseudo-ROM and instruction register.</li>
+          <li>Implementing those blocks in Verilog, followed by jump and branch instructions and the write-back multiplexer.</li>
+          <li>The design includes a real-time VGA debug display that shows the CPU's internal state.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="window popup" id="vibecheck" popover>
+      <div class="title-bar">
+        <span>vibecheck.exe</span>
+        <button class="close-button" popovertarget="vibecheck" popovertargetaction="hide" aria-label="Close">X</button>
+      </div>
+      <div class="content">
+        <h2>VibeCheck</h2>
+        <p>Oct. 2026 – Present</p>
+        <p><strong>Built with:</strong> Python, Spotify Web API, Deezer API, OAuth</p>
+        <ul>
+          <li>Building a Python tool that sorts a Spotify playlist of 1,200+ tracks by mood, using audio embeddings and clustering.</li>
+          <li>Built the data pipeline, which signs in to Spotify with OAuth and pages through the full playlist.</li>
+          <li>Handled missing fields and unusable entries, and removed duplicate recordings by ISRC, the ID code each recording carries.</li>
+          <li>Next: generate CLAP audio embeddings, cluster tracks by mood and check the clusters against hand-labeled moods.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="window popup" id="fright-academy" popover>
+      <div class="title-bar">
+        <span>fright-academy.exe</span>
+        <button class="close-button" popovertarget="fright-academy" popovertargetaction="hide" aria-label="Close">X</button>
+      </div>
+      <div class="content">
+        <h2>Fright Academy</h2>
+        <p>UofTHacks, Oct. 2026</p>
+        <p><strong>Built with:</strong> JavaScript, Three.js, MediaPipe, Web Audio API, HTML/CSS</p>
+        <ul>
+          <li>Built a hands-free "poltergeist remote" prototype that recognizes pinch, fist and swipe gestures using MediaPipe hand tracking.</li>
+          <li>Made gesture detection work at different hand sizes by normalizing distances, with a 350ms motion window and a cooldown for each action.</li>
+          <li>Developed the 3D haunted house in Three.js, with procedurally built rooms and three rooms to switch between.</li>
+          <li>Added visitors that wander the rooms, react to scares and flee once they pass a fear threshold.</li>
+        </ul>
       </div>
     </div>
 </body>

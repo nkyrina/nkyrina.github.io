@@ -19,7 +19,8 @@
     <div class="content">
         <h1>Resume</h1>
         <h2>Education</h2>
-        <p>University of Toronto, Computer Engineering</p>
+        <h3>University of Toronto</h3>
+        <p>Bachelor of Applied Science, Electrical and Computer Engineering, Sep. 2025 – Apr. 2030</p>
         <h2>Skills</h2>
         <ul>
           <li>Languages: Verilog, C, C++, Python, Java, JavaScript, HTML/CSS, MATLAB</li>
@@ -28,18 +29,25 @@
         </ul>
         <h2>Experience</h2>
         <h3>Pacbots Autonomous Robotics Team</h3>
+        <p>University of Toronto Robotics Association (UTRA)</p>
         <p>Algorithm Dev./PCB Design, Sep. 2025 – Present</p>
         <ul>
-          <li>Converted the robot's time-of-flight sensor PCB from a 2-layer to a 4-layer stackup in KiCad.</li>
-          <li>Redesigned the board's power supply with LDO regulators to remove switching noise beside the sensors.</li>
-          <li>Developing a reinforcement learning agent that navigates a Pac-Man-style maze.</li>
+          <li>Converted the robot's VL53L8CX time-of-flight sensor PCB from a 2-layer to a 4-layer stackup in KiCad, with dedicated ground and +3.3V planes for lower noise and steadier power.</li>
+          <li>Replaced two switching buck converters with LDO regulators (2.8V and 1.8V rails) to remove switching noise beside the sensors.</li>
+          <li>Added a thermal via under the sensor to spread heat into the ground plane, checked its I²C configuration against the datasheet and brought the design to zero DRC and ERC errors.</li>
+          <li>Developing a reinforcement learning agent with AMD Schola and Unreal Engine that navigates a Pac-Man-style maze.</li>
+          <li>Designed a distance-based reward function in Python that gives the agent continuous feedback instead of a reward only at the goal.</li>
         </ul>
         <h3>ECE Club</h3>
+        <p>Electrical and Computer Engineering Student Society, University of Toronto</p>
         <p>Web Developer, Sep. 2026 – Present</p>
         <ul>
-          <li>Redesigned the club website's UI in React with a responsive layout for mobile and desktop.</li>
-          <li>Built a Meet the Team page that officers can update from Google Sheets.</li>
+          <li>Audited the club's React codebase and wrote a prioritized refactor plan covering redundant dependencies, duplicate components and deployment gaps.</li>
+          <li>Redesigned the club website's UI in React with a responsive layout for mobile and desktop, and consistent typography and colours.</li>
+          <li>Built a Meet the Team page that loads its data from Google Sheets, so officers can update it without code changes or redeploys.</li>
         </ul>
+        <h2>Projects</h2>
+        <p>8-bit CPU, VibeCheck and Fright Academy: <a href="projects.html">see the project details</a>.</p>
         <p><a href="Resume_NadiaGonsalves.pdf" download>Download PDF</a></p>
     </div>
     </div>

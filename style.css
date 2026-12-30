@@ -71,8 +71,21 @@ h1, h2, h3, .title-bar {
 
 .popup {
   width: calc(100% - 40px);
+  max-height: calc(100% - 40px);
   margin: auto;
   padding: 0;
+}
+
+/* Keeps the X visible when a long pop-up scrolls */
+.popup .title-bar {
+  position: sticky;
+  top: 0;
+}
+
+.button-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
 }
 
 .popup::backdrop {
